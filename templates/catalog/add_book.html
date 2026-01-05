@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="admin-page">
+  <h1>Add New Book</h1>
+
+  <form method="post" class="form-card">
+    {% csrf_token %}
+    {{ form.as_p }}
+
+    <button type="submit" class="btn primary">Save Book</button>
+    <a href="{% url 'book_list' %}" class="btn">Cancel</a>
+  </form>
+</div>
+{% endblock %}

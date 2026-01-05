@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="dashboard">
+
+  <h1>Hello, {{ request.user.username }} 👋</h1>
+  <p class="subtitle">Welcome back to your library dashboard</p>
+
+  <div class="stats">
+    <div class="card">
+      <h3>📖 Books Borrowed</h3>
+      <p class="number">--</p>
+    </div>
+
+    <div class="card">
+      <h3>⏳ Due Soon</h3>
+      <p class="number">--</p>
+    </div>
+  </div>
+
+  <div class="actions">
+    <a href="{% url 'book_list' %}" class="btn">Browse Books</a>
+    <a href="#" class="btn secondary">My Loans</a>
+  </div>
+
+</div>
+{% endblock %}

@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="admin-page">
+
+  <div class="admin-header">
+    <h1>Librarian Dashboard 📚</h1>
+    <p class="subtitle">Manage circulation and daily operations</p>
+  </div>
+
+  <!-- Quick Actions -->
+  <div class="action-grid">
+
+    <!-- ISSUE BOOK -->
+    <a href="{% url 'issue_book' %}" class="action-card">
+      <div class="icon">📤</div>
+      <h3>Issue Book</h3>
+      <p>Assign a book to a user</p>
+    </a>
+
+    <!-- ACTIVE LOANS (RETURN HAPPENS FROM HERE) -->
+    <a href="{% url 'active_loans' %}" class="action-card">
+      <div class="icon">📥</div>
+      <h3>Return Book</h3>
+      <p>Accept returned books</p>
+    </a>
+
+    <!-- VIEW BOOKS -->
+    <a href="{% url 'book_list' %}" class="action-card">
+      <div class="icon">📚</div>
+      <h3>View Books</h3>
+      <p>Browse library inventory</p>
+    </a>
+
+    <!-- ACTIVE LOANS -->
+    <a href="{% url 'active_loans' %}" class="action-card">
+      <div class="icon">🔄</div>
+      <h3>Active Loans</h3>
+      <p>See ongoing loans</p>
+    </a>
+
+  </div>
+
+  <!-- Stats Section -->
+  <div class="stats">
+
+    <div class="card">
+      <h3>📆 Issued Today</h3>
+      <p class="number">--</p>
+    </div>
+
+    <div class="card">
+      <h3>⏰ Overdue</h3>
+      <p class="number">--</p>
+    </div>
+
+  </div>
+
+</div>
+{% endblock %}

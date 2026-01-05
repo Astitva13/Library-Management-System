@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="dashboard admin-dashboard">
+
+  <h1>Admin Dashboard ⚙️</h1>
+  <p class="subtitle">System overview & administration</p>
+
+  <div class="stats">
+    <div class="card">
+      <h3>👥 Total Users</h3>
+      <p class="number">--</p>
+    </div>
+
+    <div class="card">
+      <h3>🧑‍🏫 Librarians</h3>
+      <p class="number">--</p>
+    </div>
+
+    <div class="card">
+      <h3>📚 Total Books</h3>
+      <p class="number">--</p>
+    </div>
+
+    <div class="card">
+      <h3>🔄 Active Loans</h3>
+      <p class="number">--</p>
+    </div>
+  </div>
+
+  <div class="actions">
+    <a href="{% url 'admin_user_list' %}" class="btn">Manage Users</a>
+    <a href="#" class="btn secondary">View Users</a>
+    <a href="#" class="btn secondary">Reports</a>
+  </div>
+
+  <div class="system-note">
+    <p>✅ System status: Normal</p>
+  </div>
+
+</div>
+{% endblock %}

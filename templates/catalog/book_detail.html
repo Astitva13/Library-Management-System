@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>{{ book.title }}</h2>
+<p><strong>Author:</strong> {{ book.author }}</p>
+<p>{{ book.description }}</p>
+
+<h3>Availability</h3>
+<p>
+    Available copies:
+    {{ book.copies.filter(is_available=True).count }}
+</p>
+{% endblock %}
